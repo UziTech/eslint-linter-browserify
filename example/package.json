@@ -16,7 +16,7 @@
   "dependencies": {
     "@codemirror/lang-javascript": "^6.2.5",
     "@codemirror/lint": "^6.9.8",
-    "@rollup/plugin-commonjs": "29.1.0",
+    "@rollup/plugin-commonjs": "29.1.1",
     "@rollup/plugin-json": "6.2.0",
     "@rollup/plugin-node-resolve": "^16.1.0",
     "codemirror": "^6.0.2",
