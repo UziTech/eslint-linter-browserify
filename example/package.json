@@ -22,7 +22,7 @@
     "codemirror": "^6.0.2",
     "eslint-linter-browserify": "file:../",
     "globals": "^17.15.1",
-    "rollup": "^4.71.1",
+    "rollup": "^5.2.0",
     "serve": "^14.2.8"
   }
 }
