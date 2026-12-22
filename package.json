@@ -55,5 +55,10 @@
     "eslint": "10.17.0",
     "globals": "^17.15.1",
     "rollup": "^5.2.0"
+  },
+  "overrides": {
+    "@stackline/rollup-plugin-polyfill-node": {
+      "rollup": "$rollup"
+    }
   }
 }
